@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+migrate_months.mjs
+.pnp
+.pnp.js
+
+# build
+.next/
+out/
+build/
+dist/
+
+# env
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# misc
+.DS_Store
+*.tsbuildinfo
+next-env.d.ts
+build_log.txt
+.pipeline_status.json
+
+# IDE
+.vscode/
+.idea/
+.vercel
+.env*.local
